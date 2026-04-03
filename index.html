@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindRelief – Zihnindeki gürültüyü dindir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">MindRelief</a>
+      <div class="nav-right">
+        <a href="#" class="nav-link" id="nav-home">Home</a>
+        <div class="nav-auth" id="nav-auth">
+          <button type="button" class="btn-auth-login" id="btn-login">Login</button>
+          <button type="button" class="btn-auth-register" id="btn-register">Register</button>
+        </div>
+        <button type="button" class="btn-logout" id="btn-logout">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="landing-view">
+      <section class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">Zihnindeki gürültüyü dindir.</h1>
+          <p class="hero-subtitle">OKB ve günlük rutinlerini yönetmek için minimalist bir alan.</p>
+          <button type="button" class="cta-button" id="cta-join">Join Community</button>
+        </div>
+      </section>
+
+      <section class="info-grid" aria-label="Özellikler">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true"></div>
+          <h3 class="card-title">Daily Tracking</h3>
+          <p class="card-text">Günlük rutinlerini ve alışkanlıklarını sade bir arayüzle takip et.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true"></div>
+          <h3 class="card-title">Community Support</h3>
+          <p class="card-text">Güvenli toplulukla bağlan, deneyimleri paylaş.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true"></div>
+          <h3 class="card-title">Calmness Tools</h3>
+          <p class="card-text">Sakinleşme ve odaklanma araçlarıyla zihnini topla.</p>
+        </div>
+      </section>
+
+      <section class="community-section" aria-label="Topluluğumuz" style="display: block; padding: 2rem 1.5rem; max-width: 1000px; margin: 0 auto;">
+        <h2 class="community-heading" style="font-size: 1.35rem; text-align: center; margin-bottom: 0.4rem;">Topluluğumuz</h2>
+        <p class="community-subtitle" style="text-align: center; margin-bottom: 2rem;">Seninle aynı yolda yürüyen insanlar burada.</p>
+        <div class="community-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+          <div class="community-card" style="background: #FAF9F6; border: 1px solid rgba(178,172,136,0.25); border-radius: 20px; padding: 1.5rem; text-align: center;">
+            <div class="community-avatar" aria-hidden="true" style="width: 48px; height: 48px; margin: 0 auto 1rem; border-radius: 50%; background: #B2AC88; color: #FAF9F6; font-size: 1.15rem; font-weight: 600; display: flex; align-items: center; justify-content: center; line-height: 48px;">A</div>
+            <h3 class="community-name" style="font-size: 1rem; margin-bottom: 0.35rem;">Ayşe</h3>
+            <p class="community-bio" style="font-size: 0.9rem; margin: 0;">Burada yalnız değilim.</p>
+          </div>
+          <div class="community-card" style="background: #FAF9F6; border: 1px solid rgba(178,172,136,0.25); border-radius: 20px; padding: 1.5rem; text-align: center;">
+            <div class="community-avatar" aria-hidden="true" style="width: 48px; height: 48px; margin: 0 auto 1rem; border-radius: 50%; background: #B2AC88; color: #FAF9F6; font-size: 1.15rem; font-weight: 600; display: flex; align-items: center; justify-content: center; line-height: 48px;">K</div>
+            <h3 class="community-name" style="font-size: 1rem; margin-bottom: 0.35rem;">Kerem</h3>
+            <p class="community-bio" style="font-size: 0.9rem; margin: 0;">Rutinlerimi yönetmeyi öğreniyorum.</p>
+          </div>
+          <div class="community-card" style="background: #FAF9F6; border: 1px solid rgba(178,172,136,0.25); border-radius: 20px; padding: 1.5rem; text-align: center;">
+            <div class="community-avatar" aria-hidden="true" style="width: 48px; height: 48px; margin: 0 auto 1rem; border-radius: 50%; background: #B2AC88; color: #FAF9F6; font-size: 1.15rem; font-weight: 600; display: flex; align-items: center; justify-content: center; line-height: 48px;">M</div>
+            <h3 class="community-name" style="font-size: 1rem; margin-bottom: 0.35rem;">Merve</h3>
+            <p class="community-bio" style="font-size: 0.9rem; margin: 0;">Küçük adımlarla ilerliyorum.</p>
+          </div>
+          <div class="community-card" style="background: #FAF9F6; border: 1px solid rgba(178,172,136,0.25); border-radius: 20px; padding: 1.5rem; text-align: center;">
+            <div class="community-avatar" aria-hidden="true" style="width: 48px; height: 48px; margin: 0 auto 1rem; border-radius: 50%; background: #B2AC88; color: #FAF9F6; font-size: 1.15rem; font-weight: 600; display: flex; align-items: center; justify-content: center; line-height: 48px;">E</div>
+            <h3 class="community-name" style="font-size: 1rem; margin-bottom: 0.35rem;">Elif</h3>
+            <p class="community-bio" style="font-size: 0.9rem; margin: 0;">Topluluk bana güç veriyor.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section id="dashboard-view" class="dashboard" aria-label="MindRelief dashboard">
+      <div class="dashboard-inner">
+        <div class="dashboard-panel dashboard-panel-full">
+          <div class="dashboard-header">
+            <h2 class="dashboard-title">MindRelief Dashboard</h2>
+            <p class="dashboard-subtitle">Bugünün rutini ve kanıt fotoğrafları.</p>
+          </div>
+
+          <div class="dashboard-tabs" role="tablist" aria-label="Dashboard sekmeleri">
+            <button type="button" class="dashboard-tab is-active" id="tab-feed" role="tab" aria-selected="true" aria-controls="tab-panel-feed">
+              Topluluk Akışı
+            </button>
+            <button type="button" class="dashboard-tab" id="tab-routine" role="tab" aria-selected="false" aria-controls="tab-panel-routine">
+              Daily Routine
+            </button>
+            <button type="button" class="dashboard-tab" id="tab-evidence" role="tab" aria-selected="false" aria-controls="tab-panel-evidence">
+              Evidence Gallery
+            </button>
+          </div>
+
+          <div class="dashboard-tab-panels">
+            <section id="tab-panel-feed" class="dashboard-tab-panel" role="tabpanel" aria-labelledby="tab-feed" hidden>
+              <div class="feed-header">
+                <h3 class="section-title">Topluluk Akışı</h3>
+                <p class="section-subtitle">Kendini yalnız hissettiğinde, bu akış seni hatırlatsın.</p>
+              </div>
+
+              <div class="feed-composer" aria-label="What's on your mind">
+                <textarea id="feed-post-text" class="feed-textarea" placeholder="Bugün tüm rutinlerimi tamamladım!"></textarea>
+                <div class="feed-composer-actions">
+                  <button type="button" id="feed-post-btn" class="btn-urge">Paylaş</button>
+                </div>
+              </div>
+
+              <div class="feed-list" id="feed-list" aria-live="polite">
+                <!-- Community posts appear here -->
+              </div>
+            </section>
+
+            <section id="tab-panel-routine" class="dashboard-tab-panel" role="tabpanel" aria-labelledby="tab-routine" hidden>
+              <div class="routine-header">
+                <h3 class="section-title">Today's Routine</h3>
+                <p class="section-subtitle">Habit &amp; Routine Tracker</p>
+              </div>
+
+              <div class="routine-stats" aria-label="Daily progress and streak">
+                <div class="progress-card">
+                  <div class="progress-top">
+                    <span id="progress-text" class="progress-text">0/0 Completed</span>
+                  </div>
+                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div id="progress-fill" class="progress-fill" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="streak-card">
+                  <div class="streak-label">Current Streak</div>
+                  <div id="streak-counter" class="streak-counter">0 Days</div>
+                </div>
+              </div>
+
+              <section class="urge-surfing" aria-label="Urge Surfing">
+                <h3 class="section-title">Urge Surfing</h3>
+                <p class="section-subtitle">Dürtüyü geciktir: sadece hissi “beklemeyi” dene.</p>
+
+                <div class="urge-controls">
+                  <label class="urge-label" for="urge-duration">Süre</label>
+                  <select id="urge-duration" class="urge-select" aria-label="Urge duration">
+                    <option value="180">3 min</option>
+                    <option value="300" selected>5 min</option>
+                    <option value="420">7 min</option>
+                  </select>
+                  <button type="button" id="urge-hit-btn" class="btn-urge">Dürtü Geldi!</button>
+                </div>
+
+                <div class="urge-live" aria-live="polite">
+                  <div class="urge-countdown-wrap">
+                    <div class="urge-countdown" id="urge-countdown">00:00</div>
+                  </div>
+                  <p class="urge-prompt" id="urge-prompt">Hazır olduğunda başla. 1 adım daha…</p>
+                </div>
+
+                <div class="urge-end" id="urge-end" hidden>
+                  <p class="urge-question">Hâlâ yapmak istiyor musun?</p>
+                  <div class="urge-choices">
+                    <button type="button" class="btn-urge-choice btn-urge-yes" id="urge-yes-btn">Evet</button>
+                    <button type="button" class="btn-urge-choice btn-urge-no" id="urge-no-btn">Hayır</button>
+                  </div>
+                </div>
+              </section>
+
+              <div class="routine-input-row">
+                <input type="text" id="new-task-input" class="routine-input" placeholder="Yeni bir görev ekle (ör. Akşam yürüyüşü)" autocomplete="off">
+                <button type="button" id="add-task-btn" class="btn-add-task">Add Task</button>
+              </div>
+              <p id="task-validation-message" class="form-message" aria-live="polite"></p>
+
+              <ul class="routine-list" id="routine-list" aria-label="Daily tasks"></ul>
+            </section>
+
+            <section id="tab-panel-evidence" class="dashboard-tab-panel" role="tabpanel" aria-labelledby="tab-evidence" hidden>
+              <div class="routine-header">
+                <h3 class="section-title">Evidence Gallery</h3>
+                <p class="section-subtitle">Gün içinden kanıt ve hatırlatıcı görseller.</p>
+              </div>
+
+              <div class="evidence-upload">
+                <label for="evidence-input" class="evidence-dropzone" id="evidence-dropzone">
+                  <p class="dropzone-text" id="evidence-dropzone-text">Sürükle bırak veya tıklayarak fotoğraf seçin.</p>
+                  <input type="file" id="evidence-input" accept="image/*" multiple hidden>
+                </label>
+              </div>
+
+              <div class="evidence-gallery" id="evidence-gallery" aria-live="polite">
+                <!-- Uploaded images will appear here -->
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">© Antares Axis</p>
+  </footer>
+
+  <!-- Auth modal: Login / Register -->
+  <div class="modal-overlay" id="auth-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Kapat"></button>
+      <h2 id="modal-title" class="modal-title">Welcome back</h2>
+
+      <div id="login-view" class="modal-view">
+        <form id="login-form" class="auth-form">
+          <div class="form-row">
+            <label for="modal-email">E-posta</label>
+            <input type="email" id="modal-email" name="email" placeholder="ornek@email.com" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="modal-password">Şifre</label>
+            <input type="password" id="modal-password" name="sifre" placeholder="Şifreniz" autocomplete="current-password" required>
+          </div>
+          <p id="login-message" class="form-message" aria-live="polite"></p>
+          <button type="submit" class="btn-submit">Giriş Yap</button>
+        </form>
+        <p class="form-footer">Hesabınız yok mu? <button type="button" class="form-link-btn" id="show-register">Üye ol</button></p>
+      </div>
+
+      <div id="register-view" class="modal-view" hidden>
+        <form id="register-form" class="auth-form">
+          <div class="form-row">
+            <label for="modal-ad">Ad</label>
+            <input type="text" id="modal-ad" name="ad" placeholder="Adınız" autocomplete="given-name" required>
+          </div>
+          <div class="form-row">
+            <label for="modal-soyad">Soyad</label>
+            <input type="text" id="modal-soyad" name="soyad" placeholder="Soyadınız" autocomplete="family-name" required>
+          </div>
+          <div class="form-row">
+            <label for="modal-reg-email">E-posta</label>
+            <input type="email" id="modal-reg-email" name="email" placeholder="ornek@email.com" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="modal-reg-password">Şifre</label>
+            <input type="password" id="modal-reg-password" name="sifre" placeholder="En az 6 karakter" autocomplete="new-password" minlength="6" required>
+          </div>
+          <div class="form-row">
+            <label for="modal-reg-password2">Şifre tekrar</label>
+            <input type="password" id="modal-reg-password2" name="sifreTekrar" placeholder="Şifrenizi tekrar girin" autocomplete="new-password" minlength="6" required>
+          </div>
+          <p id="register-message" class="form-message" aria-live="polite"></p>
+          <button type="submit" class="btn-submit">Üye Ol</button>
+        </form>
+        <p class="form-footer">Zaten üye misiniz? <button type="button" class="form-link-btn" id="show-login">Giriş yap</button></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox: full-screen evidence viewer -->
+  <div class="lightbox-overlay" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Kapat">&times;</button>
+    <div class="lightbox-body">
+      <img id="lightbox-image" class="lightbox-image" alt="Evidence photo">
+      <div id="lightbox-meta" class="lightbox-meta"></div>
+    </div>
+  </div>
+
+  <!-- SOS Calming (breathing) -->
+  <button type="button" class="sos-fab" id="sos-open-btn">Nefes Al</button>
+  <div class="sos-overlay" id="sos-modal" aria-hidden="true">
+    <div class="sos-modal-card" role="dialog" aria-modal="true" aria-label="SOS Calming">
+      <button type="button" class="sos-close" id="sos-close-btn" aria-label="Kapat">Kapat</button>
+      <div class="sos-breath-area">
+        <div class="sos-circle" id="sos-circle" aria-hidden="true"></div>
+        <div class="sos-phase">
+          <div class="sos-phase-title" id="sos-phase-title">Al</div>
+          <div class="sos-phase-seconds" id="sos-phase-seconds">4</div>
+        </div>
+        <p class="sos-instruction" id="sos-instruction">Rahat bir şekilde otur. Dikkatini nefesine getir.</p>
+      </div>
+      <div class="sos-footer">
+        <p class="sos-footer-text">4-7-8 nefes tekniği. Dürtü anında dene.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="script.js?v=3"></script>
+</body>
+</html>

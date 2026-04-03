@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giriş Yap – MindRelief</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">MindRelief</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="login.html" class="nav-link nav-btn nav-btn-primary">Giriş Yap</a></li>
+        <li><a href="register.html" class="nav-link nav-btn nav-btn-outline">Üye Ol</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <div class="form-card">
+      <h1 class="form-title">Giriş Yap</h1>
+      <p class="form-desc">E-posta ve şifrenizle giriş yapın.</p>
+
+      <form id="login-form" class="auth-form" novalidate>
+        <div class="form-row">
+          <label for="login-email">E-posta adresi</label>
+          <input type="email" id="login-email" name="email" required placeholder="ornek@email.com" autocomplete="email">
+        </div>
+        <div class="form-row">
+          <label for="login-sifre">Şifre</label>
+          <input type="password" id="login-sifre" name="sifre" required placeholder="Şifreniz" autocomplete="current-password">
+        </div>
+        <p id="login-message" class="form-message" aria-live="polite"></p>
+        <button type="submit" class="btn-submit">Giriş Yap</button>
+      </form>
+
+      <p class="form-footer">
+        Hesabınız yok mu? <a href="register.html" class="form-link">Üye ol</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">© MindRelief – Zihnini Rahatlat, Hayatını Planla</p>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script>
+    document.getElementById('login-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var email = document.getElementById('login-email').value.trim();
+      var sifre = document.getElementById('login-sifre').value;
+      var msgEl = document.getElementById('login-message');
+
+      if (!email || !sifre) {
+        msgEl.textContent = 'Lütfen e-posta ve şifreyi girin.';
+        msgEl.className = 'form-message form-message-error';
+        return;
+      }
+
+      var result = window.MindReliefAuth.login(email, sifre);
+      if (result.ok) {
+        msgEl.textContent = 'Giriş başarılı! Yönlendiriliyorsunuz...';
+        msgEl.className = 'form-message form-message-success';
+        setTimeout(function() { window.location.href = 'index.html'; }, 1000);
+      } else {
+        msgEl.textContent = result.message || 'E-posta veya şifre hatalı.';
+        msgEl.className = 'form-message form-message-error';
+      }
+    });
+  </script>
+</body>
+</html>

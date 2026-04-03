@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Üye Ol – MindRelief</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">MindRelief</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="login.html" class="nav-link nav-btn nav-btn-outline">Giriş Yap</a></li>
+        <li><a href="register.html" class="nav-link nav-btn nav-btn-primary">Üye Ol</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <div class="form-card">
+      <h1 class="form-title">Üye Ol</h1>
+      <p class="form-desc">Hesap oluşturduktan sonra giriş yapabilirsiniz.</p>
+
+      <form id="register-form" class="auth-form" novalidate>
+        <div class="form-row">
+          <label for="ad">Ad</label>
+          <input type="text" id="ad" name="ad" required placeholder="Adınız" autocomplete="given-name">
+        </div>
+        <div class="form-row">
+          <label for="soyad">Soyad</label>
+          <input type="text" id="soyad" name="soyad" required placeholder="Soyadınız" autocomplete="family-name">
+        </div>
+        <div class="form-row">
+          <label for="email">E-posta adresi</label>
+          <input type="email" id="email" name="email" required placeholder="ornek@email.com" autocomplete="email">
+        </div>
+        <div class="form-row">
+          <label for="sifre">Şifre</label>
+          <input type="password" id="sifre" name="sifre" required placeholder="En az 6 karakter" autocomplete="new-password" minlength="6">
+        </div>
+        <div class="form-row">
+          <label for="sifre-tekrar">Şifre tekrar</label>
+          <input type="password" id="sifre-tekrar" name="sifreTekrar" required placeholder="Şifrenizi tekrar girin" autocomplete="new-password" minlength="6">
+        </div>
+        <p id="register-message" class="form-message" aria-live="polite"></p>
+        <button type="submit" class="btn-submit">Üye Ol</button>
+      </form>
+
+      <p class="form-footer">
+        Zaten hesabınız var mı? <a href="login.html" class="form-link">Giriş yap</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">© MindRelief – Zihnini Rahatlat, Hayatını Planla</p>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script>
+    document.getElementById('register-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var ad = document.getElementById('ad').value.trim();
+      var soyad = document.getElementById('soyad').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var sifre = document.getElementById('sifre').value;
+      var sifreTekrar = document.getElementById('sifre-tekrar').value;
+      var msgEl = document.getElementById('register-message');
+
+      if (!ad || !soyad || !email || !sifre || !sifreTekrar) {
+        msgEl.textContent = 'Lütfen tüm alanları doldurun.';
+        msgEl.className = 'form-message form-message-error';
+        return;
+      }
+      if (sifre.length < 6) {
+        msgEl.textContent = 'Şifre en az 6 karakter olmalıdır.';
+        msgEl.className = 'form-message form-message-error';
+        return;
+      }
+      if (sifre !== sifreTekrar) {
+        msgEl.textContent = 'Şifreler eşleşmiyor.';
+        msgEl.className = 'form-message form-message-error';
+        return;
+      }
+
+      var result = window.MindReliefAuth.register(ad, soyad, email, sifre);
+      if (result.ok) {
+        msgEl.textContent = 'Kayıt başarılı! Şimdi giriş yapabilirsiniz.';
+        msgEl.className = 'form-message form-message-success';
+        setTimeout(function() { window.location.href = 'login.html'; }, 1500);
+      } else {
+        msgEl.textContent = result.message || 'Bu e-posta adresi zaten kayıtlı.';
+        msgEl.className = 'form-message form-message-error';
+      }
+    });
+  </script>
+</body>
+</html>
